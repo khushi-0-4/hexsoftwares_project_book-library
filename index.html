@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Library App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button id="sidebarToggle" class="hamburger">☰</button>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <h2>🔎 Filter Books</h2>
+      <input type="text" id="searchInput" placeholder="Search for a book..." />
+      <select id="categorySelect">
+        <option value="All">All Categories</option>
+        <option value="Fiction">Fiction</option>
+        <option value="Non-Fiction">Non-Fiction</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Science">Science</option>
+        <option value="Biography">Biography</option>
+        <option value="Mystery">Mystery</option>
+        <option value="Self-Help">Self-Help</option>
+        <option value="History">History</option>
+        <option value="Sci-Fi">Sci-Fi</option>
+      </select>
+      <button id="toggleHistoryBtn">Show Borrowed History</button>
+    </aside>
+
+    <main class="content">
+      <div class="theme-toggle">
+        <label class="switch">
+          <input type="checkbox" id="themeSwitch" />
+          <span class="slider"></span>
+        </label>
+        <span>Dark Mode</span>
+      </div>
+
+      <h1>📚 My Book Library</h1>
+      <div id="bookList" class="book-grid"></div>
+      <button id="toggleHistoryBtn">Show Borrowed History</button>
+      <h2 id="historyHeading" style="display: none;">Borrowed History</h2>
+      <ul id="historyList" style="display: none;"></ul>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
